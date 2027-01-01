@@ -2,7 +2,7 @@ name: plugin-uses-dry-run
 
 steps:
   - name: Check service readiness
-    uses: buz/http-check@1.0.0
+    uses: buz/http-check@1.1.0
     with:
       url: https://example.invalid/health
       expect_status: "200"

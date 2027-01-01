@@ -20,7 +20,7 @@ Two modes in one template (`engines: [shell, ssh]`):
 ```yaml
 steps:
   - name: Package
-    uses: buz/archive@1.0.0
+    uses: buz/archive@1.1.0
     with:
       paths: src dist README.md
       output: dist/release.tar.gz
